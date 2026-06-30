@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Every Lesson, Every Milestone</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* Hero */
+.hero{
+    height:100vh;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:#fff;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.3rem;
+    line-height:1.8;
+    opacity:.95;
+}
+
+.hero button{
+    margin-top:35px;
+    padding:15px 40px;
+    border:none;
+    border-radius:50px;
+    background:#fff;
+    color:#1e3c72;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero button:hover{
+    transform:translateY(-5px);
+}
+
+/* Section */
+
+section{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:80px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    color:#1e3c72;
+    margin-bottom:60px;
+}
+
+/* Timeline */
+
+.timeline{
+    position:relative;
+    margin-left:25px;
+    border-left:4px solid #2a5298;
+}
+
+.timeline-item{
+    position:relative;
+    margin-bottom:50px;
+    padding-left:35px;
+}
+
+.timeline-item::before{
+    content:"";
+    width:18px;
+    height:18px;
+    background:#2a5298;
+    border-radius:50%;
+    position:absolute;
+    left:-11px;
+    top:8px;
+}
+
+.card{
+    background:#fff;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.year{
+    color:#2a5298;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.card h3{
+    margin:10px 0;
+    font-size:24px;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+/* Stats */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.stat{
+    background:#fff;
+    text-align:center;
+    padding:40px 20px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.stat h2{
+    color:#2a5298;
+    font-size:45px;
+}
+
+.stat p{
+    margin-top:10px;
+}
+
+/* Skills */
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.skill{
+    background:#2a5298;
+    color:#fff;
+    padding:12px 25px;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:scale(1.05);
+}
+
+/* Quote */
+
+.quote{
+    background:linear-gradient(135deg,#2a5298,#4a90e2);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.quote h2{
+    font-size:2rem;
+    font-weight:300;
+    max-width:850px;
+    margin:auto;
+    line-height:1.8;
+}
+
+footer{
+    background:#1e3c72;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+.section-title{
+    font-size:2rem;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>Every Lesson,<br>Every Milestone</h1>
+
+<p>
+Every lesson taught has shaped not only the learners I have trained,
+but also the professional I have become.
+This journey reflects years of continuous learning, meaningful experiences,
+and a passion for empowering others to succeed.
+</p>
+
+<button onclick="document.getElementById('journey').scrollIntoView({behavior:'smooth'})">
+Explore My Journey
+</button>
+
+</div>
+
+</header>
+
+<!-- TIMELINE -->
+
+<section id="journey">
+
+<h2 class="section-title">Career Journey</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<div class="card">
+<div class="year">The Beginning</div>
+<h3>Discovering My Passion</h3>
+<p>
+Started my journey in education by helping individuals understand,
+learn, and grow through engaging learning experiences.
+</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="card">
+<div class="year">Growth</div>
+<h3>Corporate Trainer</h3>
+<p>
+Transitioned into corporate training, facilitating onboarding,
+customer service excellence, communication, product knowledge,
+and professional development programmes.
+</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="card">
+<div class="year">Transformation</div>
+<h3>Learning & Development</h3>
+<p>
+Expanded into Learning & Development by designing learning journeys,
+building competency frameworks, digital learning initiatives,
+and performance-focused development programmes.
+</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="card">
+<div class="year">Today</div>
+<h3>Future Ready</h3>
+<p>
+Continuing to innovate through AI-powered learning,
+interactive training experiences, digital transformation,
+and learner-centric solutions.
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section>
+
+<h2 class="section-title">Journey at a Glance</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>16+</h2>
+<p>Years of Training Experience</p>
+</div>
+
+<div class="stat">
+<h2>1,000+</h2>
+<p>Learners Empowered</p>
+</div>
+
+<div class="stat">
+<h2>100+</h2>
+<p>Training Sessions Conducted</p>
+</div>
+
+<div class="stat">
+<h2>∞</h2>
+<p>Passion for Learning</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section>
+
+<h2 class="section-title">Core Expertise</h2>
+
+<div class="skills">
+
+<span class="skill">Learning & Development</span>
+<span class="skill">Training Facilitation</span>
+<span class="skill">Instructional Design</span>
+<span class="skill">Leadership Development</span>
+<span class="skill">AI in Learning</span>
+<span class="skill">Digital Learning</span>
+<span class="skill">Performance Coaching</span>
+<span class="skill">Customer Experience</span>
+<span class="skill">Soft Skills</span>
+<span class="skill">Learning Strategy</span>
+
+</div>
+
+</section>
+
+<!-- QUOTE -->
+
+<section class="quote">
+
+<h2>
+"Every lesson shared creates an opportunity for growth.
+Every milestone achieved inspires the next generation of learners."
+</h2>
+
+</section>
+
+<footer>
+
+<p>
+Every Lesson, Every Milestone • My Professional Journey • © 2026
+</p>
+
+</footer>
+
+</body>
+</html>
